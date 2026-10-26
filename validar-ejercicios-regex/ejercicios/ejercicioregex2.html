@@ -10,9 +10,7 @@
   <script>
     const texto = "cosa, casa y caso";
 
-    const regex = /c.sa/.test("casa");
-
-    const res = regex.test(texto);
+    const res = texto.test(/casa/);
 
     console.log(res);
   </script>
