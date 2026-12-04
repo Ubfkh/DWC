@@ -1,0 +1,21 @@
+<main>
+    <div>
+        <div>
+            <label for="dragones">🐉</label>
+            <label for="robots">🤖</label>
+        </div>
+        <div>
+            <input type="number" readonly name="dragones" id="dragones" [value]="dragones">
+            <input type="number" readonly name="robots" id="robots" [value]="robots">
+        </div>
+        <div>
+            <button (click)="sumDragon()" id="sumDragon">+</button>
+            <button (click)="sumRobot()" id="sumRobot">+</button>
+        </div>
+        <div>
+            <button (click)="resultados()" id="resultados">Terminar</button>
+            <button (click)="reiniciar()" id="reiniciar">Reiniciar</button>
+            <p id="ganador">{{ ganador }}</p>
+        </div>
+    </div>
+</main>

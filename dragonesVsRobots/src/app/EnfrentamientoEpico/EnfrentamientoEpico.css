@@ -1,0 +1,126 @@
+
+/* Estilos generales */
+* {
+  box-sizing: border-box;
+}
+
+main {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #141e30, #243b55);
+  font-family: 'Segoe UI', sans-serif;
+  padding: 20px;
+}
+
+/* Contenedor principal */
+main > div {
+  width: 100%;
+  max-width: 450px;
+  padding: 40px 30px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 25px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+  text-align: center;
+}
+
+/* Distribución de los elementos */
+main > div > div {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+/* Emojis */
+label {
+  font-size: 65px;
+  cursor: default;
+  transition: transform 0.3s ease;
+}
+
+label:hover {
+  transform: scale(1.2) rotate(8deg);
+}
+
+/* Marcadores */
+input[type="number"] {
+  width: 120px;
+  height: 75px;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: 15px;
+  background: rgba(0, 0, 0, 0.3);
+  color: white;
+  font-size: 35px;
+  font-weight: bold;
+  text-align: center;
+  outline: none;
+}
+
+/* Botones */
+button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+/* Botones de sumar */
+#sumDragon {
+  background: linear-gradient(135deg, #ff512f, #dd2476);
+  color: white;
+  font-size: 28px;
+}
+
+#sumRobot {
+  background: linear-gradient(135deg, #2193b0, #6dd5ed);
+  color: white;
+  font-size: 28px;
+}
+
+#sumDragon:hover,
+#sumRobot:hover {
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+#sumDragon:active,
+#sumRobot:active {
+  transform: scale(0.9);
+}
+
+/* Botón terminar */
+#resultados {
+  background: linear-gradient(135deg, #56ab2f, #a8e063);
+  color: #172b10;
+}
+
+/* Botón reiniciar */
+#reiniciar {
+  background: linear-gradient(135deg, #757f9a, #d7dde8);
+  color: #20283a;
+}
+
+#resultados:hover,
+#reiniciar:hover {
+  transform: translateY(-3px);
+  filter: brightness(1.1);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+}
+
+/* Resultado */
+#ganador {
+  width: 100%;
+  min-height: 35px;
+  margin: 10px 0 0;
+  color: #ffe66d;
+  font-size: 22px;
+  font-weight: bold;
+}
